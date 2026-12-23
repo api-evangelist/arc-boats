@@ -64,23 +64,33 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Arc Boats is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Arc Boats is a Los Angeles‑based company founded in 2021 that designs, manufactures, and sells all‑electric recreational and commercial boats. Their product line includes the high‑performance Arc One sport boat, the versatile Arc Coast cruiser, and the powerful Arc Sport wake‑boat. Arc builds its own battery packs, powertrains, and software in‑house, blending aerospace engineering with marine craftsmanship to deliver zero‑emission boating. The company has raised multiple funding rounds, including a $4.25M seed round led by a16z and a $30M Series A led by Eclipse, and employs over 100 staff at its Los Angeles headquarters.
 
-**Areas:** Company
+**Areas:** Company · Electric · Boats · Manufacturing · LosAngeles
 
 ## Arc Boats on APIs.io
 
 Everything profiled for Arc Boats is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/arc-boats/](https://apis.io/providers/arc-boats/)** — or go straight to one of the APIs or properties below.
 
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Arc Boats Domain Security](https://apis.io/security/arc-boats/arc-boats-domain-security/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://www.hiive.com/securities/arc-boats-stock)
+- [Website](https://arcboats.com)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -91,7 +101,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 0.0 |
 | Access clarity | 0.0 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 1.1** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -107,13 +117,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
 
